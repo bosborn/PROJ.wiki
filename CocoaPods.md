@@ -1,12 +1,18 @@
+<h2>Additional Files</h2>
+
 [Changes For CocoaPods](https://github.com/bosborn/PROJ/compare/9.2.1...9.2.1.3)
 
 [proj_config.h](https://github.com/bosborn/PROJ/blob/9.2.1.3/src/proj_config.h) - PROJ generated file
 
 [proj.db](https://github.com/bosborn/PROJ/blob/9.2.1.3/proj.db) - PROJ generated database
 
-<h2>PROJ-include</h2>
+[PROJ-include.podspec](https://github.com/bosborn/PROJ/blob/9.2.1.3/PROJ-include.podspec) - PROJ Include Pod
 
-[Podspec](https://github.com/bosborn/PROJ/blob/9.2.1.3/PROJ-include.podspec)
+[PROJ.podspec](https://github.com/bosborn/PROJ/blob/9.2.1.3/PROJ.podspec) - PROJ Pod
+
+<h2>Build & Deploy</h2>
+
+<h3>PROJ-include</h3>
 
 lint locally:
 
@@ -20,9 +26,7 @@ deploy to trunk:
 
 `pod trunk push PROJ-include.podspec`
 
-<h2>PROJ</h2>
-
-[Podspec](https://github.com/bosborn/PROJ/blob/9.2.1.3/PROJ.podspec)
+<h3>PROJ</h3>
 
 lint locally:
 
@@ -35,3 +39,17 @@ lint release:
 deploy to trunk:
 
 `pod trunk push PROJ.podspec --use-libraries --allow-warnings`
+
+<h2>Usage</h2>
+
+Pull from CocoaPods:
+
+`pod 'PROJ', '~> 9.2.1.3'`
+
+Import:
+
+`#import "proj.h"`
+
+[Library Usage Example](https://github.com/ngageoint/projections-ios/tree/PROJ)
+
+[Copy Database from Pod to Current Directory](https://github.com/ngageoint/projections-ios/blob/2ebc88ec9f600cb77d2c44323f060494014863e5/proj-ios/PROJIOUtils.m#L42)
