@@ -9,15 +9,14 @@
 * Test using lint spec
 * Deploy to trunk
 
+<h3>Files and Changes</h3>
+
 [Changes For CocoaPods](https://github.com/bosborn/PROJ/compare/9.2.1...9.2.1.3)
 
-[proj_config.h](https://github.com/bosborn/PROJ/blob/9.2.1.3/src/proj_config.h) - PROJ generated file
-
-[proj.db](https://github.com/bosborn/PROJ/blob/9.2.1.3/proj.db) - PROJ generated database
-
-[PROJ-include.podspec](https://github.com/bosborn/PROJ/blob/9.2.1.3/PROJ-include.podspec) - PROJ Include Pod
-
-[PROJ.podspec](https://github.com/bosborn/PROJ/blob/9.2.1.3/PROJ.podspec) - PROJ Pod
+* [proj_config.h](https://github.com/bosborn/PROJ/blob/9.2.1.3/src/proj_config.h) - PROJ generated file
+* [proj.db](https://github.com/bosborn/PROJ/blob/9.2.1.3/proj.db) - PROJ generated database
+* [PROJ-include.podspec](https://github.com/bosborn/PROJ/blob/9.2.1.3/PROJ-include.podspec) - Custom Podspec to release the PROJ-include Pod
+* [PROJ.podspec](https://github.com/bosborn/PROJ/blob/9.2.1.3/PROJ.podspec) - Custom Podspec to release the PROJ Pod
 
 <h2>Build & Deploy</h2>
 
