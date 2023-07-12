@@ -10,7 +10,7 @@
 
 * Sync the fork with [OSGeo/PROJ](https://github.com/OSGeo/PROJ)
 * Go to the desired [release](https://github.com/OSGeo/PROJ/releases) tag
-* Create a new branch from the tag
+* Create a new branch on the fork from the release tag commit
 * Update the branch with additional [files and changes](#files-and-changes)
 * Test using lint locally (starting with PROJ-include)
 * Create a [release](https://github.com/bosborn/PROJ/releases) to match the PROJ release (x.x.x or x.x.x.x for patch releases)
