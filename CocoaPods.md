@@ -1,4 +1,13 @@
-<h2>Additional Files</h2>
+<h2>Setup</h2>
+
+* Sync the fork
+* Go to the desired release tag
+* Create a new branch from the tag
+* Update the branch with additional needed files and changes
+* Test using lint locally (starting with PROJ-include)
+* Create a [release](https://github.com/bosborn/PROJ/releases)
+* Test using lint spec
+* Deploy to trunk
 
 [Changes For CocoaPods](https://github.com/bosborn/PROJ/compare/9.2.1...9.2.1.3)
 
