@@ -1,11 +1,19 @@
+<h2>PROJ</h2>
+
+* [Download](https://proj.org/en/9.2/download.html#current-release) and build the PROJ release
+* [Compile](https://proj.org/en/9.2/install.html#compilation-and-installation-from-source-code) PROJ (install not required)
+* Grab the following generated files from the build for setting up the CocoaPods release branch
+  * data/proj.db
+  * src/proj_config.h
+
 <h2>Setup</h2>
 
-* Sync the fork
-* Go to the desired release tag
+* Sync the fork with [OSGeo/PROJ](https://github.com/OSGeo/PROJ)
+* Go to the desired [release](https://github.com/OSGeo/PROJ/releases) tag
 * Create a new branch from the tag
-* Update the branch with additional needed files and changes
+* Update the branch with additional [files and changes](#files-and-changes)
 * Test using lint locally (starting with PROJ-include)
-* Create a [release](https://github.com/bosborn/PROJ/releases)
+* Create a [release](https://github.com/bosborn/PROJ/releases) to match the PROJ release (x.x.x or x.x.x.x for patch releases)
 * Test using lint spec
 * Deploy to trunk
 
@@ -13,10 +21,12 @@
 
 [Changes For CocoaPods](https://github.com/bosborn/PROJ/compare/9.2.1...9.2.1.3)
 
-* [proj_config.h](https://github.com/bosborn/PROJ/blob/9.2.1.3/src/proj_config.h) - PROJ generated file
-* [proj.db](https://github.com/bosborn/PROJ/blob/9.2.1.3/proj.db) - PROJ generated database
+* [src/proj_config.h](https://github.com/bosborn/PROJ/blob/9.2.1.3/src/proj_config.h) - [PROJ](#proj) generated file
+* [proj.db](https://github.com/bosborn/PROJ/blob/9.2.1.3/proj.db) - [PROJ](#proj) generated database
 * [PROJ-include.podspec](https://github.com/bosborn/PROJ/blob/9.2.1.3/PROJ-include.podspec) - Custom Podspec to release the PROJ-include Pod
+  * update version
 * [PROJ.podspec](https://github.com/bosborn/PROJ/blob/9.2.1.3/PROJ.podspec) - Custom Podspec to release the PROJ Pod
+  * update version and PROJ-include dependency version
 
 <h2>Build & Deploy</h2>
 
