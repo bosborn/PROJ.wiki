@@ -42,14 +42,26 @@ deploy to trunk:
 
 <h2>Usage</h2>
 
-Pull from CocoaPods:
+<h3>Pull from CocoaPods</h3>
 
 `pod 'PROJ', '~> 9.2.1.3'`
 
-Import:
+<h3>Xcode Setup</h3>
+
+Add `libc++.tbd` and `libsqlite3.tbd` to project target `Frameworks and Libraries`
+
+![image](https://github.com/bosborn/PROJ/assets/11667761/c1bd19ca-15fb-4f9a-8dac-bc94f1d99cbd)
+
+<h3>Import</h3>
 
 `#import "proj.h"`
 
-[Library Usage Example](https://github.com/ngageoint/projections-ios/tree/PROJ)
+<h3>Database</h3>
 
-[Copy Database from Pod to Current Directory](https://github.com/ngageoint/projections-ios/blob/2ebc88ec9f600cb77d2c44323f060494014863e5/proj-ios/PROJIOUtils.m#L42)
+[Copy Database](https://github.com/ngageoint/projections-ios/blob/2ebc88ec9f600cb77d2c44323f060494014863e5/proj-ios/PROJIOUtils.m#L42) from Pod to Current Directory
+
+<h3>Example</h3>
+
+[projections-ios](https://github.com/ngageoint/projections-ios/tree/PROJ) library
+
+
